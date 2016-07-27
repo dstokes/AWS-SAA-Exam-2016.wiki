@@ -1,0 +1,3 @@
+- AWS operates under a shared responsibility security model
+- ISO 27001, FedRAMP, DoD CSM, and PCI DSS accredited
+- EC2 IP spoofing disabled in the firewall
