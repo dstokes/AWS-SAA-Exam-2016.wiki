@@ -1,1 +1,2 @@
 - SQS launched in 2004, first service launched
+- Officially launched as a platform in 2006
