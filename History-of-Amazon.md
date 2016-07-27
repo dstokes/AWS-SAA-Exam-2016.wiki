@@ -1,0 +1,1 @@
+- SQS launched in 2004, first service launched
