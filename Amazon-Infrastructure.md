@@ -1,0 +1,2 @@
+- 16 regions & 40 availability zones as of 2016
+- 50 Cloudfront edge locations
